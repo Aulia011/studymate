@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "488110553449",
+    "project_id": "studymate-1234",
+    "storage_bucket": "studymate-1234.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488110553449:android:63abdba0c0be9dd14a25f8",
+        "android_client_info": {
+          "package_name": "com.studymate.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "488110553449-fo9t3a5cqcie5shl3nk4vcav1eq9p6rc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.studymate.app",
+            "certificate_hash": "878dcaf7b5108202005422fb966e15eeab2613bd"
+          }
+        },
+        {
+          "client_id": "488110553449-csg1ra0bdijmu12cgutrn69qcsu69pds.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKuIc2CYC3iSQiUviPj9MUhKPDzC1mHrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "488110553449-csg1ra0bdijmu12cgutrn69qcsu69pds.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
