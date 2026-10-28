@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyMate</string>
+    <string name="tagline_aplikasi">Catatan Tugas &amp; Jadwal Kuliah</string>
+    <string name="versi_aplikasi">Versi %1$s</string>
+
+    <string name="selamat_datang_kembali">Selamat Datang Kembali</string>
+    <string name="masuk_subjudul">Masuk untuk melanjutkan ke akun StudyMate Anda.</string>
+    <string name="label_email">Email Mahasiswa</string>
+    <string name="label_kata_sandi">Kata Sandi</string>
+    <string name="tampilkan_kata_sandi">Tampilkan kata sandi</string>
+    <string name="tombol_masuk">Masuk</string>
+    <string name="belum_punya_akun_daftar">Belum punya akun? Daftar Sekarang</string>
+    <string name="sudah_punya_akun_masuk">Sudah punya akun? Masuk di sini</string>
+    <string name="error_email_kosong">Email tidak boleh kosong.</string>
+    <string name="error_email_format">Format email tidak valid.</string>
+    <string name="error_kata_sandi_kosong">Kata sandi tidak boleh kosong.</string>
+    <string name="error_kata_sandi_pendek">Kata sandi minimal 6 karakter.</string>
+    <string name="error_kredensial">Email atau kata sandi salah.</string>
+    <string name="error_jaringan">Koneksi internet bermasalah. Periksa jaringan lalu coba lagi.</string>
+    <string name="error_terlalu_banyak_coba">Terlalu banyak percobaan login. Coba beberapa saat lagi.</string>
+    <string name="error_generik">Terjadi kesalahan. Coba lagi.</string>
+    <string name="masuk_berhasil">Berhasil masuk.</string>
+
+    <string name="daftar_judul">Daftar Akun Baru</string>
+    <string name="daftar_subjudul">Lengkapi data akademik untuk memulai.</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+    <string name="label_program_studi">Program Studi</string>
+    <string name="hint_program_studi">Pilih program studi</string>
+    <string name="label_semester">Semester</string>
+    <string name="hint_semester">Pilih semester</string>
+    <string name="tombol_daftar">Daftar Akun</string>
+    <string name="daftar_berhasil">Akun berhasil dibuat.</string>
+    <string name="error_nama_kosong">Nama lengkap tidak boleh kosong.</string>
+    <string name="error_nama_pendek">Nama lengkap minimal 3 karakter.</string>
+    <string name="error_prodi_kosong">Program studi wajib dipilih.</string>
+    <string name="error_semester_kosong">Semester wajib dipilih.</string>
+    <string name="error_email_terdaftar">Email sudah terdaftar. Gunakan email lain.</string>
+
+    <string name="kembali">Kembali</string>
+    <string name="tutup">Tutup</string>
+    <string name="batal">Batal</string>
+    <string name="simpan">Simpan</string>
+    <string name="simpan_perubahan">Simpan Perubahan</string>
+    <string name="hapus">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="tidak">Tidak</string>
+    <string name="pengaturan">Pengaturan</string>
+
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_tugas">Tugas</string>
+    <string name="nav_jadwal">Jadwal</string>
+    <string name="nav_kalender">Kalender</string>
+    <string name="nav_profil">Profil</string>
+
+    <string name="memuat">Memuat data</string>
+    <string name="coba_lagi">Coba Lagi</string>
+    <string name="state_error_judul">Data gagal dimuat</string>
+    <string name="state_error_pesan">Terjadi kendala saat memuat data akun Anda.</string>
+    <string name="state_kosong_tugas_judul">Belum Ada Tugas</string>
+    <string name="state_kosong_tugas_pesan">Tekan tombol tambah untuk mencatat tugas perkuliahan barumu.</string>
+    <string name="state_kosong_pencarian_judul">Tugas Tidak Ditemukan</string>
+    <string name="state_kosong_pencarian_pesan">Ubah kata kunci atau filter untuk menemukan tugas lain.</string>
+
+    <string name="sapaan_pagi">Selamat Pagi</string>
+    <string name="sapaan_siang">Selamat Siang</string>
+    <string name="sapaan_sore">Selamat Sore</string>
+    <string name="sapaan_malam">Selamat Malam</string>
+    <string name="sapaan_pengguna">%1$s, %2$s!</string>
+    <string name="dashboard_subjudul">Semester %1$d, %2$s</string>
+    <string name="dashboard_ringkasan">Ringkasan Tugas</string>
+    <string name="ringkasan_mendatang">Mendatang</string>
+    <string name="ringkasan_terlambat">Terlambat</string>
+    <string name="ringkasan_selesai">Selesai</string>
+    <string name="kuliah_hari_ini">Kuliah Hari Ini</string>
+    <string name="belum_ada_kuliah_hari_ini">Tidak ada jadwal kuliah pada hari ini.</string>
+    <string name="deadline_terdekat">Deadline Terdekat</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="belum_ada_deadline">Belum ada deadline yang perlu dikejar.</string>
+
+    <string name="judul_tugas_saya">Tugas Saya</string>
+    <string name="tugas_aktif">%1$d aktif</string>
+    <string name="cari_tugas_hint">Cari judul tugas atau mata kuliah</string>
+    <string name="urutkan">Urutkan</string>
+    <string name="urutkan_deadline">Deadline Terdekat</string>
+    <string name="urutkan_prioritas">Prioritas Tertinggi</string>
+    <string name="urutkan_judul">Judul A sampai Z</string>
+    <string name="filter_semua">Semua</string>
+    <string name="filter_belum_selesai">Belum Selesai</string>
+    <string name="filter_selesai">Selesai</string>
+    <string name="filter_individu">Individu</string>
+    <string name="filter_kelompok">Kelompok</string>
+
+    <string name="prioritas_tinggi">Tinggi</string>
+    <string name="prioritas_sedang">Sedang</string>
+    <string name="prioritas_rendah">Rendah</string>
+    <string name="kategori_individu">Individu</string>
+    <string name="kategori_kelompok">Kelompok</string>
+    <string name="kategori_praktikum">Praktikum</string>
+    <string name="kategori_kuis">Kuis</string>
+    <string name="kategori_uts_uas">UTS atau UAS</string>
+    <string name="status_selesai">Selesai</string>
+
+    <string name="sisa_waktu_hari">%1$d hari %2$d jam lagi</string>
+    <string name="sisa_waktu_jam">%1$d jam %2$d menit lagi</string>
+    <string name="sisa_waktu_menit">%1$d menit lagi</string>
+    <string name="sisa_waktu_sekarang">Deadline sedang berlangsung</string>
+    <string name="sisa_waktu_kurang_menit">Kurang dari 1 menit lagi</string>
+    <string name="terlambat_hari">Terlambat %1$d hari</string>
+    <string name="terlambat_jam">Terlambat %1$d jam</string>
+    <string name="tenggat_lewat">Tenggat sudah lewat</string>
+
+    <string name="hapus_tugas_judul">Hapus Tugas?</string>
+    <string name="hapus_tugas_pesan">Tugas \"%1$s\" akan dihapus dari akun Anda.</string>
+    <string name="tugas_dihapus">Tugas berhasil dihapus.</string>
+    <string name="tugas_ditandai_selesai">Tugas ditandai selesai.</string>
+    <string name="tugas_dibuka_kembali">Tugas dikembalikan ke belum selesai.</string>
+    <string name="gagal_memperbarui">Perubahan gagal disimpan. Coba lagi.</string>
+    <string name="tandai_selesai">Tandai Selesai</string>
+    <string name="batalkan_selesai">Batalkan Selesai</string>
+
+    <string name="tambah_tugas">Tambah Tugas</string>
+    <string name="judul_form_tambah">Tambah Tugas Baru</string>
+    <string name="judul_form_edit">Edit Tugas</string>
+    <string name="simpan_tugas">Simpan Tugas</string>
+    <string name="label_judul_tugas">Judul Tugas</string>
+    <string name="label_mata_kuliah">Mata Kuliah</string>
+    <string name="label_tanggal">Tanggal Deadline</string>
+    <string name="label_jam">Jam Deadline</string>
+    <string name="label_kategori">Kategori Tugas</string>
+    <string name="label_prioritas">Tingkat Prioritas</string>
+    <string name="label_catatan">Catatan dan Instruksi Dosen</string>
+    <string name="label_pengingat_tugas">Pengingat Notifikasi</string>
+    <string name="pengingat_saat_tenggat">Saat tenggat</string>
+    <string name="pengingat_30_menit">30 menit sebelum</string>
+    <string name="pengingat_2_jam">2 jam sebelum</string>
+    <string name="pengingat_1_hari">1 hari sebelum</string>
+    <string name="aktifkan_notif_manual">Set Notif Manual</string>
+    <string name="aktif_notif_manual_sub">Atur tanggal dan jam pengingat khusus sesuai waktu belajarmu</string>
+    <string name="label_tanggal_notif_manual">Tanggal Pengingat Manual</string>
+    <string name="label_jam_notif_manual">Jam Pengingat Manual</string>
+    <string name="error_notif_manual_kosong">Pilih tanggal dan jam untuk pengingat manual.</string>
+    <string name="error_notif_manual_lampau">Waktu pengingat manual harus di masa depan.</string>
+    <string name="label_lampiran">Lampiran Gambar</string>
+    <string name="ambil_foto">Ambil Foto</string>
+    <string name="pilih_galeri">Pilih dari Galeri</string>
+    <string name="hapus_lampiran">Hapus lampiran</string>
+    <string name="belum_ada_lampiran">Belum ada gambar terlampir.</string>
+    <string name="error_judul_kosong">Judul tugas tidak boleh kosong.</string>
+    <string name="error_judul_panjang">Judul tugas maksimal 80 karakter.</string>
+    <string name="error_mata_kuliah_kosong">Mata kuliah tidak boleh kosong.</string>
+    <string name="error_tanggal_kosong">Tanggal deadline wajib dipilih.</string>
+    <string name="error_jam_kosong">Jam deadline wajib dipilih.</string>
+    <string name="error_deadline_lampau">Deadline tidak boleh di masa lalu.</string>
+    <string name="pilih_tanggal">Pilih tanggal</string>
+    <string name="pilih_jam">Pilih jam</string>
+    <string name="tugas_tersimpan">Tugas berhasil disimpan.</string>
+    <string name="tugas_diperbarui">Perubahan tugas tersimpan.</string>
+    <string name="gagal_menyimpan">Tugas gagal disimpan. Coba lagi.</string>
+    <string name="lampiran_gagal">Gambar gagal diproses. Coba gambar lain.</string>
+    <string name="notifikasi_otomatis_info">Notifikasi berjalan sesuai opsi pengingat yang dipilih.</string>
+
+    <string name="detail_tugas">Detail Tugas</string>
+    <string name="sisa_waktu_tenggat">Sisa Waktu Tenggat</string>
+    <string name="pengingat_aktif">Pengingat aktif: %1$s</string>
+    <string name="tidak_ada_pengingat_aktif">Tidak ada pengingat terjadwal</string>
+    <string name="ringkas_notif_manual">Manual %1$s</string>
+    <string name="catatan">Catatan</string>
+    <string name="belum_ada_catatan">Tidak ada catatan untuk tugas ini.</string>
+    <string name="lampiran_gambar">Lampiran Gambar</string>
+    <string name="lihat_gambar">Lihat gambar penuh</string>
+    <string name="gambar_penuh">Gambar Lampiran</string>
+    <string name="tugas_tidak_ditemukan">Tugas tidak ditemukan.</string>
+
+    <string name="judul_jadwal_kuliah">Jadwal Kuliah</string>
+    <string name="tambah_jadwal">Tambah Jadwal</string>
+    <string name="edit_jadwal">Edit Jadwal</string>
+    <string name="simpan_jadwal">Simpan Jadwal</string>
+    <string name="label_hari_kuliah">Hari Kuliah</string>
+    <string name="label_jam_mulai">Jam Mulai</string>
+    <string name="label_jam_selesai">Jam Selesai</string>
+    <string name="label_ruangan">Ruang / Lokasi</string>
+    <string name="label_dosen">Nama Dosen (Opsional)</string>
+    <string name="label_pengingat_kuliah">Pengingat Sebelum Kelas</string>
+    <string name="kuliah_pengingat_mati">Mati</string>
+    <string name="kuliah_pengingat_15">15 menit</string>
+    <string name="kuliah_pengingat_30">30 menit</string>
+    <string name="kuliah_pengingat_60">1 jam</string>
+    <string name="label_badge_pengingat_kuliah">Pengingat %1$d mnt</string>
+    <string name="state_kosong_jadwal_judul">Belum Ada Jadwal</string>
+    <string name="state_kosong_jadwal_pesan">Tambahkan jadwal kuliah untuk hari ini agar pengingat kelas aktif.</string>
+    <string name="hapus_jadwal_judul">Hapus Jadwal?</string>
+    <string name="hapus_jadwal_pesan">Jadwal kuliah \"%1$s\" akan dihapus.</string>
+    <string name="jadwal_tersimpan">Jadwal kuliah berhasil disimpan.</string>
+    <string name="jadwal_diperbarui">Jadwal kuliah diperbarui.</string>
+    <string name="jadwal_dihapus">Jadwal kuliah dihapus.</string>
+    <string name="error_ruangan_kosong">Ruang atau lokasi wajib diisi.</string>
+    <string name="error_jam_selesai_tidak_valid">Jam selesai harus lebih lambat dari jam mulai.</string>
+
+    <string name="tanggal_lengkap">%1$s, %2$d %3$s %4$d</string>
+    <string name="bulan_tahun">%1$s %2$d</string>
+
+    <string name="profil_saya">Profil Saya</string>
+    <string name="edit_profil">Edit Profil</string>
+    <string name="ringkasan_studi">Ringkasan Studi</string>
+    <string name="tugas_selesai_stat">Tugas Selesai</string>
+    <string name="tugas_aktif_stat">Tugas Aktif</string>
+    <string name="pengaturan_aplikasi">Pengaturan Aplikasi</string>
+    <string name="tema_aplikasi">Tema Gelap</string>
+    <string name="tema_aplikasi_pesan">Gunakan tampilan gelap di seluruh layar.</string>
+    <string name="suara_notifikasi_judul">Suara Notifikasi</string>
+    <string name="suara_cerah_nama">Nada Cerah</string>
+    <string name="suara_lembut_nama">Nada Lembut</string>
+    <string name="suara_sistem_nama">Bawaan Perangkat</string>
+    <string name="uji_suara">Uji Suara</string>
+    <string name="pilih_suara_notifikasi">Pilih Nada Notifikasi</string>
+    <string name="tentang_aplikasi">Tentang StudyMate</string>
+    <string name="tentang_pesan">Pengelola jadwal kuliah dan tugas mahasiswa.</string>
+    <string name="keluar_akun">Keluar dari Akun</string>
+    <string name="keluar_judul">Keluar dari StudyMate?</string>
+    <string name="keluar_pesan">Sesi akun ini akan ditutup hingga Anda masuk kembali.</string>
+    <string name="ya_keluar">Ya, Keluar</string>
+    <string name="profil_diperbarui">Profil berhasil diperbarui.</string>
+
+    <string name="saluran_pengingat_cerah">Pengingat StudyMate (Nada Cerah)</string>
+    <string name="saluran_pengingat_lembut">Pengingat StudyMate (Nada Lembut)</string>
+    <string name="saluran_pengingat_sistem">Pengingat StudyMate (Bawaan)</string>
+    <string name="saluran_pengingat_deskripsi">Notifikasi pengingat tugas, jadwal kuliah, dan pengingat manual.</string>
+    <string name="notifikasi_judul">Pengingat Tugas: %1$s</string>
+    <string name="notifikasi_pesan_h1">Deadline besok pukul %1$s. Siapkan tugas %2$s.</string>
+    <string name="notifikasi_pesan_pas">Tenggat waktu tugas %1$s telah tiba! Segera kumpulkan tugasmu.</string>
+    <string name="notifikasi_pesan_2jam">Deadline kurang dari 2 jam lagi pukul %1$s. Segera selesaikan %2$s.</string>
+    <string name="notifikasi_pesan_menit">Deadline %1$d menit lagi pukul %2$s. Selesaikan %3$s.</string>
+    <string name="notifikasi_pesan_manual">Pengingat manual untuk tugas %1$s (tenggat %2$s).</string>
+    <string name="notifikasi_kuliah_judul">Kuliah Segera Dimulai: %1$s</string>
+    <string name="notifikasi_kuliah_pesan">Mulai pukul %1$s di %2$s.</string>
+    <string name="izin_notifikasi_pesan">Izinkan notifikasi agar pengingat deadline dan jadwal kuliah bisa muncul.</string>
+    <string name="izin_notifikasi_ditolak">Izin notifikasi ditolak. Pengingat tidak akan muncul.</string>
+    <string name="izin">Izinkan</string>
+
+    <string name="widget_nama">Ringkasan StudyMate</string>
+    <string name="widget_deskripsi">Lihat tugas terdekat dan tambah tugas cepat dari layar utama.</string>
+    <string name="widget_butuh_masuk">Masuk ke StudyMate untuk melihat tugas Anda.</string>
+    <string name="widget_kosong">Tidak ada deadline mendesak saat ini.</string>
+    <string name="widget_jumlah_aktif">%1$d tugas aktif</string>
+
+    <string name="ikon_kembali">Kembali</string>
+    <string name="ikon_tutup">Tutup</string>
+    <string name="logo_aplikasi">Ikon StudyMate</string>
+
+    <string-array name="daftar_program_studi">
+        <item>Teknik Informatika</item>
+        <item>Sistem Informasi</item>
+        <item>Teknik Komputer</item>
+        <item>Manajemen Informatika</item>
+        <item>Ilmu Komputer</item>
+        <item>Pendidikan Teknologi Informasi</item>
+    </string-array>
+
+    <string-array name="daftar_semester">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <string-array name="hari_singkat">
+        <item>Min</item>
+        <item>Sen</item>
+        <item>Sel</item>
+        <item>Rab</item>
+        <item>Kam</item>
+        <item>Jum</item>
+        <item>Sab</item>
+    </string-array>
+
+    <string-array name="hari_panjang">
+        <item>Minggu</item>
+        <item>Senin</item>
+        <item>Selasa</item>
+        <item>Rabu</item>
+        <item>Kamis</item>
+        <item>Jumat</item>
+        <item>Sabtu</item>
+    </string-array>
+
+    <string-array name="nama_bulan">
+        <item>Januari</item>
+        <item>Februari</item>
+        <item>Maret</item>
+        <item>April</item>
+        <item>Mei</item>
+        <item>Juni</item>
+        <item>Juli</item>
+        <item>Agustus</item>
+        <item>September</item>
+        <item>Oktober</item>
+        <item>November</item>
+        <item>Desember</item>
+    </string-array>
+
+    <!-- Kalender Redesign -->
+    <string name="kalender_hari_ini">Hari Ini</string>
+    <string name="kalender_mode_minggu">Minggu</string>
+    <string name="kalender_mode_bulan">Bulan</string>
+    <string name="kalender_bulan_sebelumnya">Bulan sebelumnya</string>
+    <string name="kalender_bulan_berikutnya">Bulan berikutnya</string>
+    <string name="kalender_minggu_sebelumnya">Minggu sebelumnya</string>
+    <string name="kalender_minggu_berikutnya">Minggu berikutnya</string>
+    <string name="kalender_tidak_ada_tugas">Belum ada agenda tugas pada tanggal ini</string>
+    <string name="kalender_jumlah_tugas_hari">%1$d tugas pada tanggal ini</string>
+
+    <!-- Foto Profil -->
+    <string name="ubah_foto_profil">Ubah Foto</string>
+    <string name="pilih_foto_profil">Pilih Foto Profil</string>
+    <string name="hapus_foto_profil">Hapus Foto Profil</string>
+    <string name="foto_profil_diperbarui">Foto profil diperbarui.</string>
+    <string name="foto_profil_dihapus">Foto profil dihapus.</string>
+    <string name="gagal_memuat_foto">Gagal memproses foto profil.</string>
+
+    <!-- Google OAuth -->
+    <string name="atau">atau</string>
+    <string name="masuk_dengan_google">Masuk dengan Google</string>
+    <string name="google_oauth_belum_dikonfigurasi">Login Google belum aktif. Aktifkan penyedia Google di Firebase Console lalu perbarui google-services.json.</string>
+    <string name="google_oauth_dibatalkan">Login Google dibatalkan.</string>
+    <string name="google_oauth_gagal">Gagal masuk dengan akun Google. Coba lagi nanti.</string>
+
+    <!-- Widget Carousel -->
+    <string name="widget_sebelumnya">Tugas sebelumnya</string>
+    <string name="widget_berikutnya">Tugas berikutnya</string>
+    <string name="widget_posisi">%1$d / %2$d</string>
+    <string name="widget_tambah_tugas">Tambah tugas</string>
+</resources>

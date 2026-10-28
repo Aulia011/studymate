@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="jarak_4">4dp</dimen>
+    <dimen name="jarak_8">8dp</dimen>
+    <dimen name="jarak_12">12dp</dimen>
+    <dimen name="jarak_16">16dp</dimen>
+    <dimen name="jarak_24">24dp</dimen>
+    <dimen name="jarak_32">32dp</dimen>
+    <dimen name="jarak_48">48dp</dimen>
+    <dimen name="sentuh_minimal">48dp</dimen>
+    <dimen name="radius_kecil">8dp</dimen>
+    <dimen name="radius_sedang">10dp</dimen>
+    <dimen name="radius_besar">12dp</dimen>
+    <dimen name="ukuran_ikon">24dp</dimen>
+    <dimen name="ukuran_ikon_kecil">16dp</dimen>
+    <dimen name="tinggi_pratinjau">160dp</dimen>
+    <dimen name="tinggi_kalender_sel">40dp</dimen>
+    <dimen name="padding_layar_horizontal">16dp</dimen>
+    <dimen name="padding_auth_horizontal">24dp</dimen>
+</resources>

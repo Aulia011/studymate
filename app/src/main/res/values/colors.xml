@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_theme_primary">#1F4EAD</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#E3EBFF</color>
+    <color name="md_theme_onPrimaryContainer">#001947</color>
+    <color name="md_theme_secondary">#4B5E82</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#E3EBFF</color>
+    <color name="md_theme_onSecondaryContainer">#001947</color>
+    <color name="md_theme_surface">#F7F8FA</color>
+    <color name="md_theme_onSurface">#16181D</color>
+    <color name="md_theme_surfaceVariant">#FFFFFF</color>
+    <color name="md_theme_onSurfaceVariant">#4B5260</color>
+    <color name="md_theme_outline">#646C7C</color>
+    <color name="md_theme_outlineVariant">#E2E6EE</color>
+    <color name="ikon_utama">#16181D</color>
+    <color name="md_theme_error">#B91C1C</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+    <color name="md_theme_errorContainer">#FEE2E2</color>
+    <color name="md_theme_onErrorContainer">#7F1D1D</color>
+    <color name="md_theme_background">#F7F8FA</color>
+    <color name="md_theme_onBackground">#16181D</color>
+
+    <color name="prioritas_tinggi_teks">#991B1B</color>
+    <color name="prioritas_sedang_teks">#92400E</color>
+    <color name="prioritas_rendah_teks">#166534</color>
+    <color name="status_selesai_teks">#4B5563</color>
+    <color name="latar_avatar">#E3EBFF</color>
+    <color name="teks_avatar">#001947</color>
+    <color name="latar_transparan">#00000000</color>
+    <color name="splash_latar">#1F4EAD</color>
+    <color name="splash_teks">#FFFFFF</color>
+
+    <color name="widget_latar">#FFFFFF</color>
+    <color name="widget_kartu_item">#F3F5F9</color>
+    <color name="widget_stroke">#E2E6EE</color>
+    <color name="widget_teks_utama">#16181D</color>
+    <color name="widget_teks_sekunder">#4B5260</color>
+    <color name="widget_aksen">#1F4EAD</color>
+    <color name="widget_teks_aksen">#FFFFFF</color>
+</resources>
