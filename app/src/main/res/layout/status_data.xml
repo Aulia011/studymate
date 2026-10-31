@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <com.studymate.app.ui.umum.TampilanSkeleton
+        android:id="@+id/progresData"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="@string/memuat"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_layar_horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="@dimen/jarak_8"
+            android:paddingBottom="@dimen/jarak_16">
+
+            <View
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/jarak_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <View
+                    android:layout_width="160dp"
+                    android:layout_height="16dp"
+                    android:background="@drawable/bg_skeleton_blok" />
+
+                <View
+                    android:layout_width="110dp"
+                    android:layout_height="12dp"
+                    android:layout_marginTop="@dimen/jarak_8"
+                    android:background="@drawable/bg_skeleton_blok" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/jarak_12"
+            android:background="@drawable/bg_skeleton_kartu"
+            android:orientation="vertical"
+            android:padding="@dimen/jarak_16">
+
+            <View
+                android:layout_width="120dp"
+                android:layout_height="12dp"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="180dp"
+                android:layout_height="12dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/jarak_12"
+            android:background="@drawable/bg_skeleton_kartu"
+            android:orientation="vertical"
+            android:padding="@dimen/jarak_16">
+
+            <View
+                android:layout_width="100dp"
+                android:layout_height="12dp"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="150dp"
+                android:layout_height="12dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_skeleton_kartu"
+            android:orientation="vertical"
+            android:padding="@dimen/jarak_16">
+
+            <View
+                android:layout_width="140dp"
+                android:layout_height="12dp"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="18dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+
+            <View
+                android:layout_width="200dp"
+                android:layout_height="12dp"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:background="@drawable/bg_skeleton_blok" />
+        </LinearLayout>
+
+    </com.studymate.app.ui.umum.TampilanSkeleton>
+
+    <LinearLayout
+        android:id="@+id/wadahPesanData"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/jarak_32"
+        android:layout_marginEnd="@dimen/jarak_32"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:visibility="visible">
+
+        <ImageView
+            android:id="@+id/gambarStatus"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_kosong_tugas"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+        <TextView
+            android:id="@+id/teksJudulStatus"
+            style="@style/TextAppearance.Material3.TitleMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jarak_16"
+            android:gravity="center"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold"
+            tools:text="@string/state_kosong_tugas_judul" />
+
+        <TextView
+            android:id="@+id/teksPesanStatus"
+            style="@style/TextAppearance.Material3.BodyMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jarak_8"
+            android:gravity="center"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="@string/state_kosong_tugas_pesan" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tombolAksiStatus"
+            style="@style/Tombol.Sekunder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jarak_16"
+            android:text="@string/coba_lagi"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
