@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:paddingStart="@dimen/padding_layar_horizontal"
+    android:paddingTop="@dimen/jarak_16"
+    android:paddingEnd="@dimen/padding_layar_horizontal">
+
+    <TextView
+        android:id="@+id/teksJudulJadwal"
+        style="@style/Teks.JudulHalaman"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/judul_jadwal_kuliah"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <HorizontalScrollView
+        android:id="@+id/gulirHariKuliah"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/jarak_16"
+        android:scrollbars="none"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/teksJudulJadwal">
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/grupHariKuliah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:chipSpacingHorizontal="@dimen/jarak_8"
+            app:selectionRequired="true"
+            app:singleLine="true"
+            app:singleSelection="true">
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSenin"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Sen" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSelasa"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Sel" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipRabu"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Rab" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipKamis"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Kam" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipJumat"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Jum" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipSabtu"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Sab" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipMinggu"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:ensureMinTouchTargetSize="true"
+                tools:text="Min" />
+        </com.google.android.material.chip.ChipGroup>
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/jarak_12"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/gulirHariKuliah">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/daftarJadwal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="96dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/item_jadwal" />
+
+        <include
+            android:id="@+id/statusData"
+            layout="@layout/status_data"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

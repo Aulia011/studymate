@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Kartu.StudyMate"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/jarak_8"
+    android:clickable="true"
+    android:focusable="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/jarak_4"
+        android:paddingEnd="@dimen/jarak_12"
+        android:paddingBottom="@dimen/jarak_12">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/kotakSelesai"
+            android:layout_width="@dimen/sentuh_minimal"
+            android:layout_height="@dimen/sentuh_minimal"
+            android:layout_marginStart="@dimen/jarak_4"
+            android:contentDescription="@string/tandai_selesai"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/teksJudul"
+            style="@style/TextAppearance.Material3.TitleMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/jarak_8"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="?attr/colorOnSurface"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/kotakSelesai"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Proyek UAS Pemrograman Mobile" />
+
+        <TextView
+            android:id="@+id/teksMataKuliahKategori"
+            style="@style/TextAppearance.Material3.BodyMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/teksJudul"
+            app:layout_constraintTop_toBottomOf="@id/teksJudul"
+            tools:text="Pemrograman Mobile  ·  Individu" />
+
+        <View
+            android:id="@+id/titikPrioritas"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/bg_titik_prioritas"
+            android:importantForAccessibility="no"
+            app:layout_constraintBottom_toBottomOf="@id/teksPrioritas"
+            app:layout_constraintStart_toStartOf="@id/teksJudul"
+            app:layout_constraintTop_toTopOf="@id/teksPrioritas" />
+
+        <androidx.constraintlayout.helper.widget.Flow
+            android:id="@+id/alurInfoTugas"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="@dimen/jarak_8"
+            app:constraint_referenced_ids="teksPrioritas,teksDeadline,teksSisaWaktu"
+            app:flow_horizontalBias="0"
+            app:flow_horizontalGap="6dp"
+            app:flow_horizontalStyle="packed"
+            app:flow_verticalGap="2dp"
+            app:flow_wrapMode="chain"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/titikPrioritas"
+            app:layout_constraintTop_toBottomOf="@id/teksMataKuliahKategori" />
+
+        <TextView
+            android:id="@+id/teksPrioritas"
+            style="@style/TextAppearance.Material3.LabelMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            tools:text="Tinggi" />
+
+        <TextView
+            android:id="@+id/teksDeadline"
+            style="@style/TextAppearance.Material3.BodySmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="·  25 Nov, 23:59" />
+
+        <TextView
+            android:id="@+id/teksSisaWaktu"
+            style="@style/TextAppearance.Material3.LabelMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            tools:text="3 hari 2 jam lagi" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>
