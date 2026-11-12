@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarDetail"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorSurface"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:menu="@menu/menu_detail_tugas"
+        app:navigationContentDescription="@string/ikon_kembali"
+        app:navigationIcon="@drawable/ic_kembali"
+        app:navigationIconTint="?attr/colorOnSurface"
+        app:title="@string/detail_tugas"
+        app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/gulirDetail"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        app:layout_constraintBottom_toTopOf="@id/wadahAksiDetail"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbarDetail">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/jarak_16"
+            android:paddingTop="@dimen/jarak_8"
+            android:paddingEnd="@dimen/jarak_16"
+            android:paddingBottom="@dimen/jarak_24">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/titikPrioritas"
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:background="@drawable/bg_titik_prioritas"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/teksPrioritas"
+                    style="@style/TextAppearance.Material3.LabelLarge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:textStyle="bold"
+                    tools:text="Tinggi" />
+
+                <TextView
+                    android:id="@+id/teksKategori"
+                    style="@style/TextAppearance.Material3.BodySmall"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/jarak_8"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    tools:text="·  Individu" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/teksJudul"
+                style="@style/TextAppearance.Material3.HeadlineSmall"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_12"
+                android:textColor="?attr/colorOnSurface"
+                android:textStyle="bold"
+                tools:text="Proyek UAS Pemrograman Mobile" />
+
+            <TextView
+                android:id="@+id/teksMataKuliah"
+                style="@style/TextAppearance.Material3.BodyLarge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_4"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="Pemrograman Mobile" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/kartuHitungMundur"
+                style="@style/Kartu.StudyMate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_24">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/jarak_16">
+
+                    <TextView
+                        style="@style/TextAppearance.Material3.LabelLarge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/sisa_waktu_tenggat"
+                        android:textColor="?attr/colorOnSurfaceVariant" />
+
+                    <TextView
+                        android:id="@+id/teksHitungMundur"
+                        style="@style/TextAppearance.Material3.HeadlineMedium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/jarak_4"
+                        android:accessibilityLiveRegion="polite"
+                        android:textColor="?attr/colorPrimary"
+                        android:textStyle="bold"
+                        tools:text="3 hari 2 jam lagi" />
+
+                    <TextView
+                        android:id="@+id/teksTenggatLengkap"
+                        style="@style/TextAppearance.Material3.BodySmall"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/jarak_8"
+                        android:textColor="?attr/colorOnSurface"
+                        tools:text="Senin, 25 November 2026, 23:59 WIB" />
+
+                    <TextView
+                        android:id="@+id/teksRingkasanPengingat"
+                        style="@style/TextAppearance.Material3.LabelMedium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/jarak_4"
+                        android:textColor="?attr/colorOnSurfaceVariant"
+                        tools:text="Pengingat aktif: 1 hari, 2 jam, saat tenggat" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_24"
+                android:text="@string/catatan"
+                android:textColor="?attr/colorOnSurface"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/teksCatatan"
+                style="@style/TextAppearance.Material3.BodyMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="Kumpulkan laporan dalam format PDF." />
+
+            <TextView
+                android:id="@+id/teksKosongCatatan"
+                style="@style/TextAppearance.Material3.BodyMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:text="@string/belum_ada_catatan"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                android:visibility="gone" />
+
+            <TextView
+                style="@style/TextAppearance.Material3.TitleMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_24"
+                android:text="@string/lampiran_gambar"
+                android:textColor="?attr/colorOnSurface"
+                android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/kartuLampiran"
+                style="@style/Kartu.StudyMate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/jarak_8"
+                android:clickable="true"
+                android:focusable="true"
+                android:minHeight="160dp">
+
+                <ImageView
+                    android:id="@+id/gambarLampiran"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"
+                    android:contentDescription="@string/lihat_gambar"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/teksKosongLampiran"
+                    style="@style/TextAppearance.Material3.BodyMedium"
+                    android:layout_width="match_parent"
+                    android:layout_height="160dp"
+                    android:drawableTop="@drawable/ic_lampiran"
+                    android:drawablePadding="@dimen/jarak_8"
+                    android:gravity="center"
+                    android:padding="@dimen/jarak_24"
+                    android:text="@string/belum_ada_lampiran"
+                    android:textColor="?attr/colorOnSurfaceVariant"
+                    app:drawableTint="?attr/colorOnSurfaceVariant"
+                    tools:visibility="visible" />
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <LinearLayout
+        android:id="@+id/wadahAksiDetail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?attr/colorOutlineVariant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tombolStatusSelesai"
+            style="@style/Tombol.Primer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/jarak_16"
+            android:text="@string/tandai_selesai"
+            app:icon="@drawable/ic_selesai" />
+    </LinearLayout>
+
+    <include
+        android:id="@+id/statusData"
+        layout="@layout/status_data"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
