@@ -10,8 +10,8 @@
 | Judul Aplikasi | StudyMate (Pengelola Jadwal, Tugas, dan Deadline Kuliah) |
 | Package ID | `com.studymate.app` |
 | Versi | `2.1.0` (`versionCode = 3`) |
-| Link GitHub | https://github.com/Aulia011/Studymate |
-| Link Download APK | https://github.com/Aulia011/Studymate/releases/download/v2.1.0/Studymate.apk |
+| Link GitHub | https://github.com/Aulia011/studymate |
+| Link Download APK | https://github.com/Aulia011/studymate/releases/download/v2.1.0/studymate.apk |
 
 ---
 
@@ -120,25 +120,25 @@ Seluruh tangkapan layar diambil langsung dari berkas `app-debug.apk` yang dijala
 
 | Layar Masuk (`LoginActivity`) | Layar Daftar (`RegisterActivity`) |
 | :---: | :---: |
-| ![Layar Login](screenshots/login.jpeg) | ![Layar Registrasi](screenshots/daftar%20akun.jpeg) |
+| ![Layar Login](screenshots/01_login.jpeg) | ![Layar Registrasi](screenshots/02_register.jpeg) |
 
 ### 4.2 Halaman Utama (Beranda, Tugas, dan Jadwal)
 
 | Beranda (`DashboardFragment`) | Daftar Tugas (`TugasFragment`) | Jadwal Kuliah (`JadwalFragment`) |
 | :---: | :---: | :---: |
-| ![Beranda](screenshots/dahsboard.jpeg) | ![Daftar Tugas](screenshots/daftar%20tudas.jpeg) | ![Jadwal Kuliah](screenshots/jadwal%20kuliah.jpeg) |
+| ![Beranda](screenshots/03_dahsboard.jpeg) | ![Daftar Tugas](screenshots/05_tugas.jpeg) | ![Jadwal Kuliah](screenshots/07_jadwal.jpeg) |
 
 ### 4.3 Kalender, Detail Tugas, dan Profil
 
 | Kalender (`KalenderFragment`) | Detail Tugas (`DetailTugasActivity`) | Profil (`ProfilFragment`) |
 | :---: | :---: | :---: |
-| ![Kalender](screenshots/kalender.jpeg) | ![Detail Tugas](screenshots/detail%20tugas.jpeg) | ![Profil](screenshots/profil.jpeg) |
+| ![Kalender](screenshots/08_kalender.jpeg) | ![Detail Tugas](screenshots/10_detail_tugas.jpeg) | ![Profil](screenshots/09_profil.jpeg) |
 
 ### 4.4 Formulir Input dan Mode Gelap
 
 | Tambah Tugas (`TambahEditTugasActivity`) | Tambah Jadwal (`TambahEditJadwalActivity`) | Mode Gelap (`DashboardFragment`) |
 | :---: | :---: | :---: |
-| ![Tambah Tugas](screenshots/tambah%20tugas.jpeg) | ![Tambah Jadwal](screenshots/tambah%20jadwal.jpeg) | ![Mode Gelap](screenshots/mode%20gelap.jpeg) |
+| ![Tambah Tugas](screenshots/04_form_tugas.jpeg) | ![Tambah Jadwal](screenshots/06_form_jadwal.jpeg) | ![Mode Gelap](screenshots/11_tema_gelap.jpeg) |
 
 ---
 
