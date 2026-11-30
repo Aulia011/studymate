@@ -6,7 +6,7 @@
 
     <string name="selamat_datang_kembali">Selamat Datang Kembali</string>
     <string name="masuk_subjudul">Masuk untuk melanjutkan ke akun StudyMate Anda.</string>
-    <string name="label_email">Email Mahasiswa</string>
+    <string name="label_email">Email</string>
     <string name="label_kata_sandi">Kata Sandi</string>
     <string name="tampilkan_kata_sandi">Tampilkan kata sandi</string>
     <string name="tombol_masuk">Masuk</string>

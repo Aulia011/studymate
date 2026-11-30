@@ -4,13 +4,45 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <group
-        android:scaleX="2.75"
-        android:scaleY="2.75"
-        android:translateX="21"
-        android:translateY="21">
-        <path
-            android:fillColor="#FFFFFFFF"
-            android:pathData="M5,13.18v4L12,21l7,-3.82v-4L12,17l-7,-3.82zM12,3L1,9l11,6 9,-4.91V17h2V9L12,3z" />
-    </group>
+
+    <!-- Halaman buku / kartu agenda utama -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,26 H67 A9,9 0 0 1 76,35 V71 A9,9 0 0 1 67,80 H37 A9,9 0 0 1 28,71 V35 A9,9 0 0 1 37,26 Z" />
+
+    <!-- Jilid samping kiri tipis -->
+    <path
+        android:fillColor="#FFDCE6FF"
+        android:pathData="M35,26 H36 V80 H35 A7,7 0 0 1 28,73 V33 A7,7 0 0 1 35,26 Z" />
+
+    <!-- Pita penanda halaman (bookmark) kanan atas -->
+    <path
+        android:fillColor="#FFFFBF00"
+        android:pathData="M59,23 H69 V41 L64,37 L59,41 Z" />
+
+    <!-- Baris daftar jadwal / tugas -->
+    <path
+        android:fillColor="#FFB8CCF5"
+        android:pathData="M42,43 H56 A2,2 0 0 1 56,47 H42 A2,2 0 0 1 42,43 Z" />
+    <path
+        android:fillColor="#FFB8CCF5"
+        android:pathData="M42,52 H53 A2,2 0 0 1 53,56 H42 A2,2 0 0 1 42,52 Z" />
+    <path
+        android:fillColor="#FFDCE6FF"
+        android:pathData="M42,61 H50 A2,2 0 0 1 50,65 H42 A2,2 0 0 1 42,61 Z" />
+
+    <!-- Lencana centang penyelesaian (kanan bawah) -->
+    <path
+        android:fillColor="#FF1F4EAD"
+        android:pathData="M70,53 A15,15 0 1 1 69.99,53 Z" />
+    <path
+        android:fillColor="#FFFFBF00"
+        android:pathData="M70,55.5 A12.5,12.5 0 1 1 69.99,55.5 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64,68 L68.2,72.2 L76.5,63.8"
+        android:strokeColor="#FF001947"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
 </vector>

@@ -1,13 +1,47 @@
+# Gradle & Build Artifacts
 .gradle/
 build/
+**/build/
+app/release/
+app/debug/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+.externalNativeBuild/
+.cxx/
+
+# Konfigurasi Lokal, Keystore, & Kredensial Firebase
 local.properties
 keystore.properties
 *.jks
-*.iml
-.idea/
-.DS_Store
-captures/
-.externalNativeBuild/
-.cxx/
-app/release/
+*.keystore
 *-firebase.json
+*-firebase-adminsdk-*.json
+
+# IDE & Editor
+.idea/
+*.iml
+.vscode/
+captures/
+
+# Sistem Operasi & File Sementara (termasuk lock Microsoft Office)
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.log
+
+# Dokumen & aset internal yang tidak di-push ke GitHub
+DESIGN.md
+ERD.md
+PRD.md
+RULES.md
+Soal UAS Mobile Programming.docx
+stitch_studymate_mobile_prototype/
+docs/screenshots/
+.firebaserc
+firestore.indexes.json
+firestore.rules

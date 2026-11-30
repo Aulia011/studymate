@@ -30,10 +30,9 @@
                 android:background="@drawable/bg_logo"
                 android:contentDescription="@string/logo_aplikasi"
                 android:padding="@dimen/jarak_16"
-                android:src="@drawable/ic_sekolah"
+                android:src="@drawable/ic_logo_studymate"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent"
-                app:tint="?attr/colorPrimary" />
+                app:layout_constraintTop_toTopOf="parent" />
 
             <TextView
                 android:id="@+id/teksJudul"
