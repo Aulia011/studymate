@@ -118,11 +118,14 @@ class LoginActivity : AppCompatActivity() {
                 }
             } catch (e: CancellationException) {
                 throw e
-            } catch (_: GetCredentialCancellationException) {
+            } catch (e: GetCredentialCancellationException) {
+                android.util.Log.w("LoginActivity", "Google login dibatalkan pengguna", e)
                 viewModel.tanganiKesalahanGoogle(KesalahanValidasi.GOOGLE_DIBATALKAN)
-            } catch (_: GetCredentialException) {
+            } catch (e: GetCredentialException) {
+                android.util.Log.e("LoginActivity", "Google CredentialManager error: ${e.message}", e)
                 viewModel.tanganiKesalahanGoogle(KesalahanValidasi.GOOGLE_GAGAL)
-            } catch (_: Exception) {
+            } catch (e: Exception) {
+                android.util.Log.e("LoginActivity", "Google login error: ${e.message}", e)
                 viewModel.tanganiKesalahanGoogle(KesalahanValidasi.GOOGLE_GAGAL)
             }
         }
@@ -131,6 +134,9 @@ class LoginActivity : AppCompatActivity() {
     @SuppressLint("DiscouragedApi")
     /** Mengambil Web Client ID OAuth dari resource jika sudah dikonfigurasi. */
     private fun dapatkanWebClientId(): String? {
+        val directString = runCatching { getString(R.string.default_web_client_id) }.getOrNull()
+        if (!directString.isNullOrBlank()) return directString
+
         val idRes = resources.getIdentifier("default_web_client_id", "string", packageName)
         if (idRes == 0) return null
         return getString(idRes).takeIf { it.isNotBlank() }

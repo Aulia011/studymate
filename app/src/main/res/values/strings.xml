@@ -323,6 +323,7 @@
     <string name="gagal_memuat_foto">Gagal memproses foto profil.</string>
 
     <!-- Google OAuth -->
+    <string name="default_web_client_id" translatable="false">488110553449-csg1ra0bdijmu12cgutrn69qcsu69pds.apps.googleusercontent.com</string>
     <string name="atau">atau</string>
     <string name="masuk_dengan_google">Masuk dengan Google</string>
     <string name="google_oauth_belum_dikonfigurasi">Login Google belum aktif. Aktifkan penyedia Google di Firebase Console lalu perbarui google-services.json.</string>
