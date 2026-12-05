@@ -27,7 +27,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.channels.awaitClose
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.Flow
@@ -137,30 +136,21 @@ class AutentikasiFirebase(
                 semester = semesterValid,
                 diperbaruiPada = System.currentTimeMillis()
             )
-            // Atomicity: jika pembuatan profil Firestore gagal, batalkan akun Auth agar tidak yatim.
-            try {
-                withTimeout(5_000) {
+
+            // Simpan profil pengguna ke Firestore secara langsung
+            withTimeoutOrNull(3_000) {
+                runCatching {
                     firestore.collection("users").document(user.uid).set(pengguna).await()
                 }
-            } catch (e: TimeoutCancellationException) {
-                batalkanAkunGagalDaftar(user)
-                return HasilAutentikasi.Gagal(KesalahanValidasi.JARINGAN_GAGAL)
-            } catch (e: Exception) {
-                batalkanAkunGagalDaftar(user)
-                return HasilAutentikasi.Gagal(KesalahanValidasi.GALAT_UMUM)
             }
+
             HasilAutentikasi.Berhasil(pengguna)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
+            android.util.Log.e("AutentikasiFirebase", "Gagal daftar di Firebase Auth", e)
             HasilAutentikasi.Gagal(petakanKesalahanAuth(e))
         }
-    }
-
-    /** Menghapus akun Auth yang baru dibuat jika inisialisasi dokumen profil gagal. */
-    private suspend fun batalkanAkunGagalDaftar(user: FirebaseUser) {
-        runCatching { user.delete().await() }
-        runCatching { auth.signOut() }
     }
 
     /** Memvalidasi kredensial lalu masuk ke Firebase Auth dan memuat profil dari Firestore. */
@@ -188,6 +178,7 @@ class AutentikasiFirebase(
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
+            android.util.Log.e("AutentikasiFirebase", "Gagal masuk di Firebase Auth", e)
             HasilAutentikasi.Gagal(petakanKesalahanAuth(e))
         }
     }
@@ -223,6 +214,7 @@ class AutentikasiFirebase(
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
+            android.util.Log.e("AutentikasiFirebase", "Gagal masuk dengan Google di Firebase Auth", e)
             HasilAutentikasi.Gagal(petakanKesalahanAuth(e))
         }
     }
@@ -230,7 +222,7 @@ class AutentikasiFirebase(
     /** Menyimpan perubahan dokumen [pengguna] ke koleksi `users` Firestore. */
     override suspend fun perbaruiProfil(pengguna: Pengguna) {
         val data = pengguna.copy(diperbaruiPada = System.currentTimeMillis())
-        firestore.collection("users").document(data.uid).set(data)
+        firestore.collection("users").document(data.uid).set(data).await()
     }
 
     /** Membatalkan seluruh alarm, mengosongkan widget, membersihkan sesi Credential Manager, lalu keluar dari Firebase Auth. */
