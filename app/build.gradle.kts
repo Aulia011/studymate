@@ -75,7 +75,7 @@ android {
     applicationVariants.all {
         outputs.all {
             val output = this as? com.android.build.gradle.internal.api.BaseVariantOutputImpl
-            output?.outputFileName = "studymate-${name}.apk"
+            output?.outputFileName = if (buildType.name == "release") "studymate.apk" else "studymate-${name}.apk"
         }
     }
 }
