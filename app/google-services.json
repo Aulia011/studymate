@@ -30,6 +30,14 @@
           }
         },
         {
+          "client_id": "488110553449-st9l49h4372of618n9rq129k2v1u3oe8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.studymate.app",
+            "certificate_hash": "3497bc709dbaba5efaae3b33735712157c396b25"
+          }
+        },
+        {
           "client_id": "488110553449-csg1ra0bdijmu12cgutrn69qcsu69pds.apps.googleusercontent.com",
           "client_type": 3
         }
